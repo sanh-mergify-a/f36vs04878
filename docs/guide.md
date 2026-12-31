@@ -1,2 +1,2 @@
 # Guide
-This is teh guide.
+This is the guide.
