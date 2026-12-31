@@ -1,0 +1,12 @@
+merge_protections:
+  - name: review
+    if: []
+    success_conditions:
+      - "#approved-reviews-by >= 1"
+merge_protections_settings:
+  reporting_method: deployments
+  auto_merge_conditions: true
+queue_rules:
+  - name: default
+    merge_conditions:
+      - check-success = ci
